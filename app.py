@@ -12,7 +12,7 @@ class InputData(BaseModel):
     SibSp: int = Field(..., description="Number of siblings/spouses aboard")
     Parch: int = Field(..., description="Number of parents/children aboard")
     Fare: float = Field(..., description="Fare paid (in dollars)")
-    Embarked: int = Field(..., description="Port of Embarkation (0 = S, 1 = C, 2 = Q)")
+    Embarked: int = Field(..., description="Port of Embarkation (0 = C, 1 = Q, 2 = S)")
 
 @app.post("/predict")
 async def make_prediction(input_data: InputData):

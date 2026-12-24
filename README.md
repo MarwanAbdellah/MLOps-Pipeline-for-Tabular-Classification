@@ -140,6 +140,9 @@ MLOps-Pipeline-for-Tabular-Classification/
 ├── Dockerfile                    # python:3.11-slim container for the API
 ├── requirements.txt              # Python dependencies
 ├── .github/workflows/main.yml    # CI/CD pipeline to build & push Docker image
+├── models/
+│   ├── titanic_model.onnx        # Trained model
+│   └── scaler.json               # Age and Fare range from training, used by Inference.py
 ├── Notebooks/
 │   └── Train_classification.ipynb  # EDA, model training & ONNX export
 ├── LICENSE                       # MIT License

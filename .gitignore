@@ -1,4 +1,6 @@
 Dataset
 env
-models
+models/*
+!models/titanic_model.onnx
+!models/scaler.json
 __pycache__
