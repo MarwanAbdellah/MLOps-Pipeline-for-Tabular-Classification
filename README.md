@@ -109,6 +109,18 @@ docker run -di -p 8000:8000 --name mlops_image mlops_container
 
 ---
 
+## 📏 Model Results
+
+Scores on 179 test passengers. They were not used for training or for picking the best epoch.
+
+| Accuracy | ROC-AUC | Survived precision | Survived recall | Survived F1 |
+|---|---|---|---|---|
+| 0.782 | 0.841 | 0.80 | 0.58 | 0.67 |
+
+Always predicting "did not survive" would score 0.615. The test set is small, so expect a few points of difference on another split: over 10 random splits the same setup averaged 0.810 accuracy (standard deviation 0.029) and 0.846 ROC-AUC.
+
+---
+
 ## 🧪 Testing & Verification
 
 There are no automated tests in this repository. To verify the pipeline works end-to-end:
